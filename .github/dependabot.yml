@@ -6,3 +6,7 @@ updates:
     directory: /
     schedule:
       interval: monthly
+    # Wait a week after a release before proposing it, so a compromised or
+    # yanked action release has time to be caught first.
+    cooldown:
+      default-days: 7
