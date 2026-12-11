@@ -1,0 +1,8 @@
+# Keeps the SHA-pinned GitHub Actions current: Dependabot opens a PR that
+# moves both the SHA and the version comment when a new release ships.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
