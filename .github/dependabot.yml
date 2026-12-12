@@ -1,0 +1,12 @@
+# Keeps the SHA-pinned GitHub Actions current: Dependabot opens a PR that
+# moves both the SHA and the version comment when a new release ships.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    # Wait a week after a release before proposing it, so a compromised or
+    # yanked action release has time to be caught first.
+    cooldown:
+      default-days: 7
